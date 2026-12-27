@@ -87,6 +87,10 @@ void gen() { // one test, WITHOUT the "t" line
     cout << n << '\n'; pr(arr(n, 1, tc ? rnd(1, 9) : 1e9));
 }
 void brute() { } // none? cin.ignore(1e9) + edit check
+// [OPT] in your own check: if (i == j) return bad("i == j");
+bool bad(string why) {
+    cerr << "\nchecker: " << why; return false;
+}
 // ignores whitespace; many valid answers / doubles? edit it
 bool check(string in, string out, string exp) {
     istringstream A(out), B(exp);
